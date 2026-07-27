@@ -43,14 +43,14 @@ public class AnimationControl : MonoBehaviour
     {
         animationClips = new Dictionary<ClipName, AnimationClip>
         {
-            {ClipName.Idle, clip.idle},
-            {ClipName.Walk, clip.walk},
-            {ClipName.ChangeUp, clip.changeUp},
-            {ClipName.HoldUp, clip.holdUp},
-            {ClipName.ChangeDown, clip.changeDown},
+            {ClipName.Idle,         clip.idle},
+            {ClipName.Walk,         clip.walk},
+            {ClipName.ChangeUp,     clip.changeUp},
+            {ClipName.HoldUp,       clip.holdUp},
+            {ClipName.ChangeDown,   clip.changeDown},
             {ClipName.ChangeUpMove, clip.changeUpMove},
-            {ClipName.HoldUpMove, clip.holdUpMove},
-            {ClipName.StopUpMove, clip.stopUpMove}
+            {ClipName.HoldUpMove,   clip.holdUpMove},
+            {ClipName.StopUpMove,   clip.stopUpMove}
         };
     }
 
